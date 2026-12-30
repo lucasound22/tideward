@@ -22,3 +22,6 @@ Run on iPhone and iPad screen sizes in Chromium with touch emulation. Apple's We
 - Touch docking screen opens with on-canvas controls
 - Saved game restores after reload
 - No sideways scrolling
+
+## New-player playtest
+Scripted play using only the yellow next-step bar reached 6 deliveries on all four screen sizes, with no script errors. This checks that the path works, not whether it is fun.
